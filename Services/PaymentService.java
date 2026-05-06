@@ -14,7 +14,7 @@ public class PaymentService {
     }
 
     public boolean processPayment() {
-        PaymentStrategy paymentStrategy = PaymentFactory.getPaymentStrategy(method, amount);
+        PaymentStrategy paymentStrategy = PaymentFactory.getPaymentStrategy(method);
         paymentStrategy.pay(amount);
         return true;
     }

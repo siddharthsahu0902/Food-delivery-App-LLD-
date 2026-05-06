@@ -7,7 +7,7 @@ import deliveryapp.strategy.PaymentStrategy;
 import deliveryapp.strategy.UPIpaymentStrategy;
 
 public class PaymentFactory {
-    public static PaymentStrategy getPaymentStrategy(PaymentMethod method, double amount) {
+    public static PaymentStrategy getPaymentStrategy(PaymentMethod method) {
         switch (method) {
             case COD:
                 return new CODPaymentStrategy();
